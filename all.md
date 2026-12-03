@@ -5,6 +5,7 @@ The table below lists all polls registered and analyzed so far.
 | Period     | Polling firm/Commissioner(s) | CDU | BE | PAN | L | PS | IL | A | PSD | CDS–PP | AD | CH |
 |:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
+| [2–30 November 2026](2026-11-30-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A |
 | [26 October–23 November 2026](2026-11-23-Pitagórica.html) | Pitagórica <br> CNN Portugal | 1–4% <br> 0 | 1–3% <br> 0 | 0–1% <br> 0 | 2–5% <br> 0–1 | 27–34% <br> 6–8 | 4–7% <br> 0–1 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 21–27% <br> 5–6 | 25–31% <br> 6–7 |
 | [13–19 November 2026](2026-11-19-CESOP–UCP.html) | CESOP–UCP <br> Antena 1, Público and RTP | 4–7% <br> 0–1 | 2–4% <br> 0–1 | N/A <br> N/A | 4–7% <br> 0–1 | 22–28% <br> 5–6 | 7–11% <br> 1–2 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 23–29% <br> 5–7 | 20–26% <br> 4–6 |
 | [11–18 November 2026](2026-11-18-Intercampus.html) | Intercampus <br> Correio da Manhã | 2–6% <br> 0–1 | 1–4% <br> 0 | 2–4% <br> 0–1 | 3–6% <br> 0–1 | 25–32% <br> 6–8 | 7–12% <br> 1–2 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 20–26% <br> 4–6 | 20–27% <br> 5–7 |
