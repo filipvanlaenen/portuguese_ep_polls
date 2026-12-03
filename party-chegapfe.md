@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 25.7% | 22.3–28.9% | 21.5–29.7% | 20.9–30.4% | 19.9–31.8% |
+| N/A | [Poll Average](average.html) | 25.0% | 22.0–28.5% | 21.3–29.4% | 20.8–30.3% | 19.8–31.8% |
+| [2–30 November 2026](2026-11-30-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 27.2% | N/A | N/A | N/A | N/A |
 | [26 October–23 November 2026](2026-11-23-Pitagórica.html) | Pitagórica <br> CNN Portugal | 27.5% | 25.5–29.6% | 25.0–30.2% | 24.5–30.7% | 23.6–31.7% |
 | [13–19 November 2026](2026-11-19-CESOP–UCP.html) | CESOP–UCP <br> Antena 1, Público and RTP | 23.0% | 21.2–24.9% | 20.7–25.5% | 20.2–25.9% | 19.4–26.9% |
 | [11–18 November 2026](2026-11-18-Intercampus.html) | Intercampus <br> Correio da Manhã | 23.7% | 21.6–26.1% | 20.9–26.8% | 20.4–27.4% | 19.4–28.6% |
@@ -146,22 +147,23 @@ The following table shows the probability mass function per percentage block of 
 | 15.5–16.5% | 0% | 100% |  |
 | 16.5–17.5% | 0% | 100% |  |
 | 17.5–18.5% | 0% | 100% |  |
-| 18.5–19.5% | 0.2% | 100% |  |
-| 19.5–20.5% | 1.2% | 99.7% |  |
-| 20.5–21.5% | 4% | 98.6% |  |
-| 21.5–22.5% | 8% | 95% |  |
-| 22.5–23.5% | 11% | 87% |  |
-| 23.5–24.5% | 12% | 77% |  |
-| 24.5–25.5% | 13% | 65% |  |
-| 25.5–26.5% | 14% | 52% | Median |
-| 26.5–27.5% | 14% | 38% |  |
-| 27.5–28.5% | 11% | 24% |  |
-| 28.5–29.5% | 7% | 13% |  |
-| 29.5–30.5% | 4% | 6% |  |
-| 30.5–31.5% | 1.5% | 2% |  |
+| 18.5–19.5% | 0.3% | 100% |  |
+| 19.5–20.5% | 1.4% | 99.7% |  |
+| 20.5–21.5% | 5% | 98% |  |
+| 21.5–22.5% | 9% | 94% |  |
+| 22.5–23.5% | 13% | 84% |  |
+| 23.5–24.5% | 15% | 71% |  |
+| 24.5–25.5% | 14% | 56% | Median |
+| 25.5–26.5% | 14% | 42% |  |
+| 26.5–27.5% | 11% | 29% |  |
+| 27.5–28.5% | 8% | 17% |  |
+| 28.5–29.5% | 5% | 9% |  |
+| 29.5–30.5% | 3% | 5% |  |
+| 30.5–31.5% | 1.2% | 2% |  |
 | 31.5–32.5% | 0.5% | 0.7% |  |
-| 32.5–33.5% | 0.1% | 0.2% |  |
-| 33.5–34.5% | 0% | 0% |  |
+| 32.5–33.5% | 0.2% | 0.2% |  |
+| 33.5–34.5% | 0% | 0.1% |  |
+| 34.5–35.5% | 0% | 0% |  |
 
 
 ## Seats
@@ -173,6 +175,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 6 | 5–7 | 5–7 | 5–7 | 4–8 |
+| [2–30 November 2026](2026-11-30-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI |  |  |  |  |  |
 | [26 October–23 November 2026](2026-11-23-Pitagórica.html) | Pitagórica <br> CNN Portugal | 6 | 6–7 | 6–7 | 6–7 | 5–7 |
 | [13–19 November 2026](2026-11-19-CESOP–UCP.html) | CESOP–UCP <br> Antena 1, Público and RTP | 5 | 5–6 | 5–6 | 4–6 | 4–6 |
 | [11–18 November 2026](2026-11-18-Intercampus.html) | Intercampus <br> Correio da Manhã | 6 | 5–6 | 5–6 | 5–7 | 4–7 |
@@ -295,11 +298,11 @@ The following table shows the probability mass function per seat for the [poll a
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
-| 4 | 1.1% | 100% |  |
-| 5 | 28% | 98.9% |  |
-| 6 | 51% | 71% | Median |
-| 7 | 19% | 20% |  |
-| 8 | 0.6% | 0.6% |  |
+| 4 | 1.4% | 100% |  |
+| 5 | 35% | 98.6% |  |
+| 6 | 49% | 64% | Median |
+| 7 | 14% | 15% |  |
+| 8 | 0.7% | 0.7% |  |
 | 9 | 0% | 0% |  |
 
 
