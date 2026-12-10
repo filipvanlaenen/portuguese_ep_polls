@@ -9,8 +9,8 @@ The table below lists the polls on which the average is based. They are the most
 | Period     | Polling firm/Commissioner(s) | CDU | BE | PAN | L | PS | IL | A | PSD | CDS–PP | AD | CH |
 |:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
-| N/A | Poll Average | 1–6% <br> 0–1 | 1–4% <br> 0 | 0–4% <br> 0 | 3–6% <br> 0–1 | 23–33% <br> 5–8 | 3–11% <br> 0–2 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 18–28% <br> 4–7 | 21–30% <br> 5–7 |
-| [2–30 November 2026](2026-11-30-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 2–4% <br> 0 | 1–3% <br> 0 | 0–1% <br> 0 | 3–5% <br> 0–1 | 27–33% <br> 6–8 | 4–7% <br> 0–1 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 21–27% <br> 5–6 | 24–30% <br> 5–7 |
+| N/A | Poll Average | 1–6% <br> 0–1 | 1–4% <br> 0 | 0–4% <br> 0 | 3–6% <br> 0–1 | 23–33% <br> 5–8 | 3–11% <br> 0–2 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 18–29% <br> 4–7 | 21–30% <br> 5–7 |
+| [9 November–6 December 2026](2026-12-06-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 2–4% <br> 0 | 1–3% <br> 0 | 0–1% <br> 0 | 3–5% <br> 0–1 | 26–32% <br> 6–8 | 4–7% <br> 0–1 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 23–29% <br> 5–7 | 23–29% <br> 5–7 |
 | [13–19 November 2026](2026-11-19-CESOP–UCP.html) | CESOP–UCP <br> Antena 1, Público and RTP | 4–7% <br> 0–1 | 2–4% <br> 0–1 | N/A <br> N/A | 4–7% <br> 0–1 | 22–28% <br> 5–6 | 7–11% <br> 1–2 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 23–29% <br> 5–7 | 20–26% <br> 4–6 |
 | [11–18 November 2026](2026-11-18-Intercampus.html) | Intercampus <br> Correio da Manhã | 2–6% <br> 0–1 | 1–4% <br> 0 | 2–4% <br> 0–1 | 3–6% <br> 0–1 | 25–32% <br> 6–8 | 7–12% <br> 1–2 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 20–26% <br> 4–6 | 20–27% <br> 5–7 |
 | [9–10 November 2026](2026-11-10-Aximage.html) | Aximage <br> Diário de Notícias | 1–4% <br> 0 | 1–4% <br> 0–1 | 1–3% <br> 0 | 3–6% <br> 0–1 | 26–34% <br> 6–8 | 5–10% <br> 1–2 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 17–24% <br> 4–6 | 24–32% <br> 5–8 |
@@ -45,16 +45,16 @@ Only polls for which at least the sample size has been published are included in
 | Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | <a href="#coligação-democrática-unitária-(gue/ngl)">Coligação Democrática Unitária (GUE/NGL)</a> | 0.0% | 3.1% | 1.9–5.2% |1.7–5.7% | 1.4–6.0% | 1.1–6.7% |
-| <a href="#bloco-de-esquerda-(gue/ngl)">Bloco de Esquerda (GUE/NGL)</a> | 0.0% | 2.2% | 1.4–3.4% |1.2–3.7% | 1.1–4.0% | 0.8–4.5% |
-| <a href="#pessoas–animais–natureza-(greens/efa)">Pessoas–Animais–Natureza (Greens/EFA)</a> | 0.0% | 1.7% | 0.3–3.2% |0.3–3.5% | 0.2–3.9% | 0.1–4.5% |
+| <a href="#bloco-de-esquerda-(gue/ngl)">Bloco de Esquerda (GUE/NGL)</a> | 0.0% | 2.3% | 1.5–3.4% |1.3–3.7% | 1.2–4.0% | 0.9–4.5% |
+| <a href="#pessoas–animais–natureza-(greens/efa)">Pessoas–Animais–Natureza (Greens/EFA)</a> | 0.0% | 1.7% | 0.2–3.2% |0.2–3.5% | 0.1–3.9% | 0.1–4.5% |
 | <a href="#livre-(greens/efa)">LIVRE (Greens/EFA)</a> | 0.0% | 4.3% | 3.3–5.5% |3.0–5.9% | 2.8–6.2% | 2.4–6.9% |
-| <a href="#partido-socialista-(s&d)">Partido Socialista (S&D)</a> | 0.0% | 28.9% | 24.9–31.7% |24.0–32.4% | 23.3–33.1% | 22.2–34.4% |
-| <a href="#iniciativa-liberal-(re)">Iniciativa Liberal (RE)</a> | 0.0% | 7.0% | 3.9–9.8% |3.5–10.4% | 3.3–10.8% | 2.8–11.8% |
+| <a href="#partido-socialista-(s&d)">Partido Socialista (S&D)</a> | 0.0% | 28.7% | 24.9–31.5% |24.0–32.3% | 23.3–33.0% | 22.2–34.3% |
+| <a href="#iniciativa-liberal-(re)">Iniciativa Liberal (RE)</a> | 0.0% | 7.0% | 4.0–9.8% |3.6–10.4% | 3.3–10.8% | 2.8–11.8% |
 | <a href="#aliança-(re)">Aliança (RE)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#partido-social-democrata-(epp)">Partido Social Democrata (EPP)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#cds–partido-popular-(epp)">CDS–Partido Popular (EPP)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#aliança-democrática-(epp)">Aliança Democrática (EPP)</a> | 0.0% | 24.2% | 20.2–27.2% |19.2–27.8% | 18.4–28.4% | 17.1–29.5% |
-| <a href="#chega-(pfe)">Chega (PfE)</a> | 0.0% | 25.6% | 22.3–28.8% |21.5–29.6% | 20.9–30.3% | 19.9–31.7% |
+| <a href="#aliança-democrática-(epp)">Aliança Democrática (EPP)</a> | 0.0% | 24.8% | 20.2–27.5% |19.2–28.1% | 18.4–28.7% | 17.1–29.7% |
+| <a href="#chega-(pfe)">Chega (PfE)</a> | 0.0% | 25.3% | 22.2–28.3% |21.5–29.2% | 20.9–30.0% | 19.9–31.6% |
 
 ### Coligação Democrática Unitária (GUE/NGL)
 
@@ -83,10 +83,10 @@ Only polls for which at least the sample size has been published are included in
 | 0.5–1.5% | 0% | 100% |  |
 | 1.5–2.5% | 0.1% | 100% |  |
 | 2.5–3.5% | 5% | 99.9% |  |
-| 3.5–4.5% | 17% | 95% |  |
-| 4.5–5.5% | 15% | 78% |  |
-| 5.5–6.5% | 9% | 63% |  |
-| 6.5–7.5% | 10% | 54% | Median |
+| 3.5–4.5% | 15% | 95% |  |
+| 4.5–5.5% | 15% | 80% |  |
+| 5.5–6.5% | 11% | 65% |  |
+| 6.5–7.5% | 10% | 55% | Median |
 | 7.5–8.5% | 15% | 44% |  |
 | 8.5–9.5% | 16% | 29% |  |
 | 9.5–10.5% | 9% | 13% |  |
@@ -128,14 +128,14 @@ Only polls for which at least the sample size has been published are included in
 | 23.5–24.5% | 5% | 97% |  |
 | 24.5–25.5% | 7% | 92% |  |
 | 25.5–26.5% | 8% | 85% |  |
-| 26.5–27.5% | 9% | 78% |  |
-| 27.5–28.5% | 13% | 68% |  |
-| 28.5–29.5% | 16% | 56% | Median |
-| 29.5–30.5% | 16% | 40% |  |
-| 30.5–31.5% | 12% | 24% |  |
-| 31.5–32.5% | 7% | 11% |  |
+| 26.5–27.5% | 11% | 77% |  |
+| 27.5–28.5% | 14% | 66% |  |
+| 28.5–29.5% | 17% | 53% | Median |
+| 29.5–30.5% | 15% | 36% |  |
+| 30.5–31.5% | 11% | 21% |  |
+| 31.5–32.5% | 6% | 10% |  |
 | 32.5–33.5% | 3% | 4% |  |
-| 33.5–34.5% | 1.1% | 1.5% |  |
+| 33.5–34.5% | 0.9% | 1.3% |  |
 | 34.5–35.5% | 0.3% | 0.4% |  |
 | 35.5–36.5% | 0.1% | 0.1% |  |
 | 36.5–37.5% | 0% | 0% |  |
@@ -146,8 +146,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 22% | 100% | Last Result |
-| 0.5–1.5% | 25% | 78% |  |
+| 0.0–0.5% | 27% | 100% | Last Result |
+| 0.5–1.5% | 19% | 73% |  |
 | 1.5–2.5% | 29% | 53% | Median |
 | 2.5–3.5% | 19% | 24% |  |
 | 3.5–4.5% | 4% | 5% |  |
@@ -184,15 +184,15 @@ Only polls for which at least the sample size has been published are included in
 | 20.5–21.5% | 4% | 98.6% |  |
 | 21.5–22.5% | 8% | 95% |  |
 | 22.5–23.5% | 11% | 87% |  |
-| 23.5–24.5% | 12% | 77% |  |
-| 24.5–25.5% | 13% | 64% |  |
-| 25.5–26.5% | 15% | 51% | Median |
-| 26.5–27.5% | 14% | 36% |  |
-| 27.5–28.5% | 11% | 22% |  |
-| 28.5–29.5% | 7% | 12% |  |
-| 29.5–30.5% | 3% | 5% |  |
-| 30.5–31.5% | 1.3% | 2% |  |
-| 31.5–32.5% | 0.5% | 0.6% |  |
+| 23.5–24.5% | 14% | 76% |  |
+| 24.5–25.5% | 16% | 61% | Median |
+| 25.5–26.5% | 16% | 46% |  |
+| 26.5–27.5% | 13% | 30% |  |
+| 27.5–28.5% | 8% | 17% |  |
+| 28.5–29.5% | 5% | 9% |  |
+| 29.5–30.5% | 2% | 4% |  |
+| 30.5–31.5% | 1.0% | 2% |  |
+| 31.5–32.5% | 0.4% | 0.6% |  |
 | 32.5–33.5% | 0.1% | 0.2% |  |
 | 33.5–34.5% | 0% | 0% |  |
 
@@ -222,17 +222,17 @@ Only polls for which at least the sample size has been published are included in
 | 16.5–17.5% | 0.7% | 99.8% |  |
 | 17.5–18.5% | 2% | 99.0% |  |
 | 18.5–19.5% | 4% | 97% |  |
-| 19.5–20.5% | 6% | 93% |  |
+| 19.5–20.5% | 5% | 93% |  |
 | 20.5–21.5% | 7% | 88% |  |
-| 21.5–22.5% | 9% | 80% |  |
-| 22.5–23.5% | 12% | 71% |  |
-| 23.5–24.5% | 14% | 59% | Median |
-| 24.5–25.5% | 15% | 45% |  |
-| 25.5–26.5% | 14% | 30% |  |
-| 26.5–27.5% | 9% | 16% |  |
-| 27.5–28.5% | 5% | 7% |  |
-| 28.5–29.5% | 2% | 2% |  |
-| 29.5–30.5% | 0.4% | 0.5% |  |
+| 21.5–22.5% | 8% | 81% |  |
+| 22.5–23.5% | 9% | 73% |  |
+| 23.5–24.5% | 12% | 65% |  |
+| 24.5–25.5% | 15% | 53% | Median |
+| 25.5–26.5% | 16% | 38% |  |
+| 26.5–27.5% | 12% | 21% |  |
+| 27.5–28.5% | 6% | 9% |  |
+| 28.5–29.5% | 2% | 3% |  |
+| 29.5–30.5% | 0.6% | 0.7% |  |
 | 30.5–31.5% | 0.1% | 0.1% |  |
 | 31.5–32.5% | 0% | 0% |  |
 
@@ -243,8 +243,8 @@ Only polls for which at least the sample size has been published are included in
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
-| 0.5–1.5% | 16% | 100% |  |
-| 1.5–2.5% | 48% | 84% | Median |
+| 0.5–1.5% | 13% | 100% |  |
+| 1.5–2.5% | 50% | 87% | Median |
 | 2.5–3.5% | 30% | 37% |  |
 | 3.5–4.5% | 7% | 7% |  |
 | 4.5–5.5% | 0.5% | 0.5% |  |
@@ -287,7 +287,7 @@ Only polls for which at least the sample size has been published are included in
 | <a href="#aliança-(re)">Aliança (RE)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#partido-social-democrata-(epp)">Partido Social Democrata (EPP)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
 | <a href="#cds–partido-popular-(epp)">CDS–Partido Popular (EPP)</a> | 0 | N/A | N/A |N/A | N/A | N/A |
-| <a href="#aliança-democrática-(epp)">Aliança Democrática (EPP)</a> | 0 | 6 | 5–6 |4–6 | 4–7 | 4–7 |
+| <a href="#aliança-democrática-(epp)">Aliança Democrática (EPP)</a> | 0 | 6 | 5–6 |4–7 | 4–7 | 4–7 |
 | <a href="#chega-(pfe)">Chega (PfE)</a> | 0 | 6 | 5–7 |5–7 | 5–7 | 4–8 |
 
 ### Coligação Democrática Unitária (GUE/NGL)
@@ -334,8 +334,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 38% | 100% | Last Result |
-| 1 | 62% | 62% | Median |
+| 0 | 39% | 100% | Last Result |
+| 1 | 61% | 61% | Median |
 | 2 | 0% | 0% |  |
 
 ### Partido Socialista (S&D)
@@ -352,9 +352,9 @@ Only polls for which at least the sample size has been published are included in
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
 | 5 | 7% | 100% |  |
-| 6 | 27% | 93% |  |
-| 7 | 57% | 65% | Median |
-| 8 | 9% | 9% |  |
+| 6 | 29% | 93% |  |
+| 7 | 55% | 63% | Median |
+| 8 | 8% | 8% |  |
 | 9 | 0.1% | 0.1% |  |
 | 10 | 0% | 0% |  |
 
@@ -366,8 +366,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 12% | 100% | Last Result |
-| 1 | 50% | 88% | Median |
+| 0 | 11% | 100% | Last Result |
+| 1 | 51% | 89% | Median |
 | 2 | 38% | 38% |  |
 | 3 | 0.5% | 0.5% |  |
 | 4 | 0% | 0% |  |
@@ -403,9 +403,9 @@ Only polls for which at least the sample size has been published are included in
 | 2 | 0% | 100% |  |
 | 3 | 0.1% | 100% |  |
 | 4 | 8% | 99.9% |  |
-| 5 | 40% | 92% |  |
-| 6 | 47% | 52% | Median |
-| 7 | 4% | 4% |  |
+| 5 | 33% | 92% |  |
+| 6 | 53% | 59% | Median |
+| 7 | 6% | 6% |  |
 | 8 | 0% | 0% |  |
 
 ### Chega (PfE)
@@ -421,9 +421,9 @@ Only polls for which at least the sample size has been published are included in
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
 | 4 | 1.1% | 100% |  |
-| 5 | 28% | 98.9% |  |
-| 6 | 53% | 71% | Median |
-| 7 | 17% | 17% |  |
+| 5 | 31% | 98.9% |  |
+| 6 | 55% | 68% | Median |
+| 7 | 13% | 13% |  |
 | 8 | 0.6% | 0.6% |  |
 | 9 | 0% | 0% |  |
 
@@ -438,7 +438,7 @@ Only polls for which at least the sample size has been published are included in
 |:---------:|:-----------:|:------:|:---------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | Partido Socialista (S&D) | 0 | 7 | 0% | 6–7 | 5–8 | 5–8 | 5–8 |
 | Chega (PfE) | 0 | 6 | 0% | 5–7 | 5–7 | 5–7 | 4–8 |
-| Aliança Democrática (EPP) – CDS–Partido Popular (EPP) – Partido Social Democrata (EPP) | 0 | 6 | 0% | 5–6 | 4–6 | 4–7 | 4–7 |
+| Aliança Democrática (EPP) – CDS–Partido Popular (EPP) – Partido Social Democrata (EPP) | 0 | 6 | 0% | 5–6 | 4–7 | 4–7 | 4–7 |
 | Aliança (RE) – Iniciativa Liberal (RE) | 0 | 1 | 0% | 0–2 | 0–2 | 0–2 | 0–3 |
 | Bloco de Esquerda (GUE/NGL) – Coligação Democrática Unitária (GUE/NGL) | 0 | 0 | 0% | 0–1 | 0–1 | 0–1 | 0–2 |
 | LIVRE (Greens/EFA) – Pessoas–Animais–Natureza (Greens/EFA) | 0 | 1 | 0% | 0–1 | 0–1 | 0–1 | 0–1 |
@@ -455,9 +455,9 @@ Only polls for which at least the sample size has been published are included in
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
 | 5 | 7% | 100% |  |
-| 6 | 27% | 93% |  |
-| 7 | 57% | 65% | Median |
-| 8 | 9% | 9% |  |
+| 6 | 29% | 93% |  |
+| 7 | 55% | 63% | Median |
+| 8 | 8% | 8% |  |
 | 9 | 0.1% | 0.1% |  |
 | 10 | 0% | 0% |  |
 
@@ -472,9 +472,9 @@ Only polls for which at least the sample size has been published are included in
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
 | 4 | 1.1% | 100% |  |
-| 5 | 28% | 98.9% |  |
-| 6 | 53% | 71% | Median |
-| 7 | 17% | 17% |  |
+| 5 | 31% | 98.9% |  |
+| 6 | 55% | 68% | Median |
+| 7 | 13% | 13% |  |
 | 8 | 0.6% | 0.6% |  |
 | 9 | 0% | 0% |  |
 
@@ -489,9 +489,9 @@ Only polls for which at least the sample size has been published are included in
 | 2 | 0% | 100% |  |
 | 3 | 0.1% | 100% |  |
 | 4 | 8% | 99.9% |  |
-| 5 | 40% | 92% |  |
-| 6 | 47% | 52% | Median |
-| 7 | 4% | 4% |  |
+| 5 | 33% | 92% |  |
+| 6 | 53% | 59% | Median |
+| 7 | 6% | 6% |  |
 | 8 | 0% | 0% |  |
 
 ### Aliança (RE) – Iniciativa Liberal (RE)
@@ -500,8 +500,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 12% | 100% | Last Result |
-| 1 | 50% | 88% | Median |
+| 0 | 11% | 100% | Last Result |
+| 1 | 51% | 89% | Median |
 | 2 | 38% | 38% |  |
 | 3 | 0.5% | 0.5% |  |
 | 4 | 0% | 0% |  |
@@ -523,8 +523,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 37% | 100% | Last Result |
-| 1 | 62% | 63% | Median |
+| 0 | 38% | 100% | Last Result |
+| 1 | 62% | 62% | Median |
 | 2 | 0.5% | 0.5% |  |
 | 3 | 0% | 0% |  |
 
