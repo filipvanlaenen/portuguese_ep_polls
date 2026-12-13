@@ -10,7 +10,9 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 25.3% | 22.2–28.3% | 21.5–29.2% | 20.9–30.0% | 19.9–31.6% |
+| N/A | [Poll Average](average.html) | 25.7% | 22.7–28.4% | 21.9–29.2% | 21.3–29.9% | 20.2–31.4% |
+| [30 November–8 December 2026](2026-12-08-Intercampus.html) | Intercampus <br> CMTV, Correio da Manhã, Negócios and News Now | 25.8% | 23.5–28.2% | 22.9–28.9% | 22.3–29.5% | 21.3–30.7% |
+| [7–8 December 2026](2026-12-08-Aximage.html) | Aximage <br> Diário de Notícias | 27.3% | 24.8–29.9% | 24.1–30.6% | 23.6–31.3% | 22.4–32.6% |
 | [9 November–6 December 2026](2026-12-06-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 25.9% | 24.0–27.9% | 23.4–28.5% | 23.0–29.0% | 22.1–30.0% |
 | [2–30 November 2026](2026-11-30-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 27.2% | 25.3–29.3% | 24.7–29.9% | 24.3–30.4% | 23.4–31.4% |
 | [26 October–23 November 2026](2026-11-23-Pitagórica.html) | Pitagórica <br> CNN Portugal | 27.5% | 25.5–29.6% | 25.0–30.2% | 24.5–30.7% | 23.6–31.7% |
@@ -148,21 +150,21 @@ The following table shows the probability mass function per percentage block of 
 | 15.5–16.5% | 0% | 100% |  |
 | 16.5–17.5% | 0% | 100% |  |
 | 17.5–18.5% | 0% | 100% |  |
-| 18.5–19.5% | 0.2% | 100% |  |
-| 19.5–20.5% | 1.2% | 99.7% |  |
-| 20.5–21.5% | 4% | 98.6% |  |
-| 21.5–22.5% | 8% | 95% |  |
-| 22.5–23.5% | 11% | 87% |  |
-| 23.5–24.5% | 14% | 76% |  |
-| 24.5–25.5% | 16% | 61% | Median |
-| 25.5–26.5% | 16% | 46% |  |
-| 26.5–27.5% | 13% | 30% |  |
-| 27.5–28.5% | 8% | 17% |  |
+| 18.5–19.5% | 0.1% | 100% |  |
+| 19.5–20.5% | 0.7% | 99.9% |  |
+| 20.5–21.5% | 2% | 99.1% |  |
+| 21.5–22.5% | 5% | 97% |  |
+| 22.5–23.5% | 9% | 91% |  |
+| 23.5–24.5% | 13% | 82% |  |
+| 24.5–25.5% | 17% | 69% |  |
+| 25.5–26.5% | 18% | 53% | Median |
+| 26.5–27.5% | 16% | 34% |  |
+| 27.5–28.5% | 10% | 19% |  |
 | 28.5–29.5% | 5% | 9% |  |
 | 29.5–30.5% | 2% | 4% |  |
-| 30.5–31.5% | 1.0% | 2% |  |
-| 31.5–32.5% | 0.4% | 0.6% |  |
-| 32.5–33.5% | 0.1% | 0.2% |  |
+| 30.5–31.5% | 0.9% | 1.3% |  |
+| 31.5–32.5% | 0.3% | 0.4% |  |
+| 32.5–33.5% | 0.1% | 0.1% |  |
 | 33.5–34.5% | 0% | 0% |  |
 
 
@@ -174,7 +176,9 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 6 | 5–7 | 5–7 | 5–7 | 4–8 |
+| N/A | [Poll Average](average.html) | 6 | 5–7 | 5–7 | 5–7 | 4–7 |
+| [30 November–8 December 2026](2026-12-08-Intercampus.html) | Intercampus <br> CMTV, Correio da Manhã, Negócios and News Now | 6 | 6–7 | 5–7 | 5–7 | 5–7 |
+| [7–8 December 2026](2026-12-08-Aximage.html) | Aximage <br> Diário de Notícias | 6 | 6–7 | 6–7 | 5–7 | 5–8 |
 | [9 November–6 December 2026](2026-12-06-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 6 | 5–6 | 5–7 | 5–7 | 5–7 |
 | [2–30 November 2026](2026-11-30-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 6 | 6–7 | 6–7 | 5–7 | 5–7 |
 | [26 October–23 November 2026](2026-11-23-Pitagórica.html) | Pitagórica <br> CNN Portugal | 6 | 6–7 | 6–7 | 6–7 | 5–7 |
@@ -299,11 +303,11 @@ The following table shows the probability mass function per seat for the [poll a
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
-| 4 | 1.1% | 100% |  |
-| 5 | 31% | 98.9% |  |
-| 6 | 55% | 68% | Median |
-| 7 | 13% | 13% |  |
-| 8 | 0.6% | 0.6% |  |
+| 4 | 0.8% | 100% |  |
+| 5 | 24% | 99.2% |  |
+| 6 | 61% | 76% | Median |
+| 7 | 15% | 15% |  |
+| 8 | 0.5% | 0.5% |  |
 | 9 | 0% | 0% |  |
 
 
