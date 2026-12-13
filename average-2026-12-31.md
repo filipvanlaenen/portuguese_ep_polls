@@ -321,8 +321,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 98.5% | 100% | Last Result, Median |
-| 1 | 1.5% | 1.5% |  |
+| 0 | 98% | 100% | Last Result, Median |
+| 1 | 2% | 2% |  |
 | 2 | 0% | 0% |  |
 
 ### LIVRE (Greens/EFA)
@@ -401,8 +401,8 @@ Only polls for which at least the sample size has been published are included in
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
-| 4 | 5% | 100% |  |
-| 5 | 28% | 95% |  |
+| 4 | 4% | 100% |  |
+| 5 | 29% | 96% |  |
 | 6 | 60% | 67% | Median |
 | 7 | 7% | 7% |  |
 | 8 | 0% | 0% |  |
@@ -421,9 +421,9 @@ Only polls for which at least the sample size has been published are included in
 | 3 | 0% | 100% |  |
 | 4 | 0.8% | 100% |  |
 | 5 | 24% | 99.2% |  |
-| 6 | 61% | 76% | Median |
+| 6 | 60% | 75% | Median |
 | 7 | 15% | 15% |  |
-| 8 | 0.5% | 0.5% |  |
+| 8 | 0.4% | 0.4% |  |
 | 9 | 0% | 0% |  |
 
 
@@ -471,9 +471,9 @@ Only polls for which at least the sample size has been published are included in
 | 3 | 0% | 100% |  |
 | 4 | 0.8% | 100% |  |
 | 5 | 24% | 99.2% |  |
-| 6 | 61% | 76% | Median |
+| 6 | 60% | 75% | Median |
 | 7 | 15% | 15% |  |
-| 8 | 0.5% | 0.5% |  |
+| 8 | 0.4% | 0.4% |  |
 | 9 | 0% | 0% |  |
 
 ### Aliança Democrática (EPP) – CDS–Partido Popular (EPP) – Partido Social Democrata (EPP)
@@ -486,8 +486,8 @@ Only polls for which at least the sample size has been published are included in
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
-| 4 | 5% | 100% |  |
-| 5 | 28% | 95% |  |
+| 4 | 4% | 100% |  |
+| 5 | 29% | 96% |  |
 | 6 | 60% | 67% | Median |
 | 7 | 7% | 7% |  |
 | 8 | 0% | 0% |  |
@@ -511,7 +511,7 @@ Only polls for which at least the sample size has been published are included in
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 78% | 100% | Last Result, Median |
-| 1 | 21% | 22% |  |
+| 1 | 20% | 22% |  |
 | 2 | 1.1% | 1.1% |  |
 | 3 | 0% | 0% |  |
 
@@ -530,6 +530,6 @@ Only polls for which at least the sample size has been published are included in
 ## Technical Information
 
 + **Number of polls included in this average:** 5
-+ **Lowest number of simulations done in a poll included in this average:** 1,048,576
-+ **Total number of simulations done in the polls included in this average:** 8,388,608
-+ **Error estimate:** 3.09%
++ **Lowest number of simulations done in a poll included in this average:** 2,097,152
++ **Total number of simulations done in the polls included in this average:** 10,485,760
++ **Error estimate:** 2.24%
