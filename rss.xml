@@ -8,7 +8,7 @@
     <title>All Registered Polls for the European Parliament</title>
     <link>https://filipvanlaenen.github.io/portuguese_ep_polls</link>
     <description>All Registered Polls for the European Parliament</description>
-    <pubDate>Sun, 13 Dec 2026 14:54:16 +0100</pubDate>
+    <pubDate>Sun, 13 Dec 2026 19:55:36 +0100</pubDate>
     <item>
       <title>Opinion Poll by Intercampus for CMTV, Correio da Manhã, Negócios and News Now, 30 November–8 December 2026 – Seat Projections for the Parties</title>
       <link>https://filipvanlaenen.github.io/portuguese_ep_polls/2026-12-08-Intercampus.html#seats</link>
@@ -16,8 +16,8 @@
       <enclosure url="https://filipvanlaenen.github.io/portuguese_ep_polls/2026-12-08-Intercampus-seats.png"
         length="251942"
         type="image/png"/>
-      <pubDate>Sun, 13 Dec 2026 14:47:29 +0100</pubDate>
-      <dc:date>2026-12-13T14:47:29.008619+01:00</dc:date>
+      <pubDate>Sun, 13 Dec 2026 19:50:12 +0100</pubDate>
+      <dc:date>2026-12-13T19:50:12.86718+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by Intercampus for CMTV, Correio da Manhã, Negócios and News Now, 30 November–8 December 2026 – Seat Projections for a Selection of Coalitions</title>
@@ -26,8 +26,8 @@
       <enclosure url="https://filipvanlaenen.github.io/portuguese_ep_polls/2026-12-08-Intercampus-coalitions-seats.png"
         length="172314"
         type="image/png"/>
-      <pubDate>Sun, 13 Dec 2026 14:47:29 +0100</pubDate>
-      <dc:date>2026-12-13T14:47:29.008619+01:00</dc:date>
+      <pubDate>Sun, 13 Dec 2026 19:50:12 +0100</pubDate>
+      <dc:date>2026-12-13T19:50:12.86718+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by Intercampus for CMTV, Correio da Manhã, Negócios and News Now, 30 November–8 December 2026 – Voting Intentions</title>
@@ -36,8 +36,8 @@
       <enclosure url="https://filipvanlaenen.github.io/portuguese_ep_polls/2026-12-08-Intercampus.png"
         length="322703"
         type="image/png"/>
-      <pubDate>Sun, 13 Dec 2026 14:47:29 +0100</pubDate>
-      <dc:date>2026-12-13T14:47:29.008619+01:00</dc:date>
+      <pubDate>Sun, 13 Dec 2026 19:50:12 +0100</pubDate>
+      <dc:date>2026-12-13T19:50:12.86718+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by Aximage for Diário de Notícias, 7–8 December 2026 – Seat Projections for the Parties</title>
@@ -46,8 +46,8 @@
       <enclosure url="https://filipvanlaenen.github.io/portuguese_ep_polls/2026-12-08-Aximage-seats.png"
         length="251250"
         type="image/png"/>
-      <pubDate>Sun, 13 Dec 2026 14:54:16 +0100</pubDate>
-      <dc:date>2026-12-13T14:54:16.164706+01:00</dc:date>
+      <pubDate>Sun, 13 Dec 2026 19:55:36 +0100</pubDate>
+      <dc:date>2026-12-13T19:55:36.937592+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by Aximage for Diário de Notícias, 7–8 December 2026 – Seat Projections for a Selection of Coalitions</title>
@@ -56,8 +56,8 @@
       <enclosure url="https://filipvanlaenen.github.io/portuguese_ep_polls/2026-12-08-Aximage-coalitions-seats.png"
         length="170348"
         type="image/png"/>
-      <pubDate>Sun, 13 Dec 2026 14:54:16 +0100</pubDate>
-      <dc:date>2026-12-13T14:54:16.164706+01:00</dc:date>
+      <pubDate>Sun, 13 Dec 2026 19:55:36 +0100</pubDate>
+      <dc:date>2026-12-13T19:55:36.937592+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by Aximage for Diário de Notícias, 7–8 December 2026 – Voting Intentions</title>
@@ -66,8 +66,8 @@
       <enclosure url="https://filipvanlaenen.github.io/portuguese_ep_polls/2026-12-08-Aximage.png"
         length="307960"
         type="image/png"/>
-      <pubDate>Sun, 13 Dec 2026 14:54:16 +0100</pubDate>
-      <dc:date>2026-12-13T14:54:16.164706+01:00</dc:date>
+      <pubDate>Sun, 13 Dec 2026 19:55:36 +0100</pubDate>
+      <dc:date>2026-12-13T19:55:36.937592+01:00</dc:date>
     </item>
     <item>
       <title>Opinion Poll by Pitagórica for CNN Portugal, Sol and TVI, 9 November–6 December 2026 – Seat Projections for the Parties</title>
@@ -2769,6 +2769,6 @@
       <pubDate>Mon, 23 Sep 2024 19:51:27 +0200</pubDate>
       <dc:date>2024-09-23T19:51:27.949735+02:00</dc:date>
     </item>
-    <dc:date>2026-12-13T14:54:16.164706+01:00</dc:date>
+    <dc:date>2026-12-13T19:55:36.937592+01:00</dc:date>
   </channel>
 </rss>
