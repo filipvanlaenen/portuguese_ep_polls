@@ -10,7 +10,9 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 28.1% | 24.7–31.0% | 23.9–31.7% | 23.3–32.3% | 22.1–33.5% |
+| N/A | [Poll Average](average.html) | 28.1% | 24.7–30.9% | 23.9–31.6% | 23.2–32.3% | 22.1–33.4% |
+| [23 November–20 December 2026](2026-12-20-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 28.7% | 26.7–30.8% | 26.2–31.4% | 25.7–32.0% | 24.8–33.0% |
+| [15 November–13 December 2026](2026-12-13-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 28.7% | N/A | N/A | N/A | N/A |
 | [30 November–8 December 2026](2026-12-08-Intercampus.html) | Intercampus <br> CMTV, Correio da Manhã, Negócios and News Now | 27.7% | 25.4–30.2% | 24.7–30.9% | 24.2–31.6% | 23.1–32.8% |
 | [7–8 December 2026](2026-12-08-Aximage.html) | Aximage <br> Diário de Notícias | 27.8% | 25.4–30.5% | 24.7–31.2% | 24.1–31.9% | 23.0–33.2% |
 | [9 November–6 December 2026](2026-12-06-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 29.0% | 27.0–31.1% | 26.4–31.7% | 25.9–32.2% | 25.0–33.2% |
@@ -32,7 +34,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [7 September–3 October 2026](2026-10-03-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 27.5% | N/A | N/A | N/A | N/A |
 | [31 August–26 September 2026](2026-09-26-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 27.7% | N/A | N/A | N/A | N/A |
 | [24 August–18 September 2026](2026-09-18-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 27.9% | N/A | N/A | N/A | N/A |
-| [14–15 September 2026](2026-09-15-Aximage.html) | Aximage <br> Diário de Notícias | 29.0% | 26.7–31.9% | 26.0–32.7% | 25.4–33.3% | 24.2–34.7% |
+| [14–15 September 2026](2026-09-15-Aximage.html) | Aximage <br> Diário de Notícias | 29.2% | 26.7–31.9% | 26.0–32.7% | 25.4–33.3% | 24.2–34.7% |
 | [7–14 September 2026](2026-09-14-Intercampus.html) | Intercampus <br> Correio da Manhã | 27.5% | 25.1–30.0% | 24.5–30.7% | 23.9–31.4% | 22.8–32.6% |
 | [17 August–7 September 2026](2026-09-07-Pitagórica.html) | Pitagórica <br> CNN Portugal and TVI | 28.6% | N/A | N/A | N/A | N/A |
 | [1–7 September 2026](2026-09-07-Aximage.html) | Aximage <br> Folha Nacional | 29.6% | N/A | N/A | N/A | N/A |
@@ -158,14 +160,14 @@ The following table shows the probability mass function per percentage block of 
 | 23.5–24.5% | 6% | 96% |  |
 | 24.5–25.5% | 8% | 91% |  |
 | 25.5–26.5% | 11% | 82% |  |
-| 26.5–27.5% | 13% | 72% |  |
-| 27.5–28.5% | 15% | 58% | Median |
-| 28.5–29.5% | 16% | 43% |  |
-| 29.5–30.5% | 13% | 27% |  |
-| 30.5–31.5% | 8% | 14% |  |
-| 31.5–32.5% | 4% | 6% |  |
-| 32.5–33.5% | 1.4% | 2% |  |
-| 33.5–34.5% | 0.4% | 0.5% |  |
+| 26.5–27.5% | 14% | 71% |  |
+| 27.5–28.5% | 16% | 58% | Median |
+| 28.5–29.5% | 16% | 42% |  |
+| 29.5–30.5% | 13% | 26% |  |
+| 30.5–31.5% | 8% | 13% |  |
+| 31.5–32.5% | 4% | 5% |  |
+| 32.5–33.5% | 1.3% | 2% |  |
+| 33.5–34.5% | 0.3% | 0.4% |  |
 | 34.5–35.5% | 0.1% | 0.1% |  |
 | 35.5–36.5% | 0% | 0% |  |
 
@@ -179,6 +181,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 7 | 6–7 | 5–7 | 5–8 | 5–8 |
+| [23 November–20 December 2026](2026-12-20-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 7 | 6–7 | 6–7 | 6–7 | 6–8 |
+| [15 November–13 December 2026](2026-12-13-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI |  |  |  |  |  |
 | [30 November–8 December 2026](2026-12-08-Intercampus.html) | Intercampus <br> CMTV, Correio da Manhã, Negócios and News Now | 7 | 6–7 | 6–7 | 6–8 | 5–8 |
 | [7–8 December 2026](2026-12-08-Aximage.html) | Aximage <br> Diário de Notícias | 6 | 6–7 | 6–7 | 5–8 | 5–8 |
 | [9 November–6 December 2026](2026-12-06-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 7 | 6–7 | 6–7 | 6–8 | 6–8 |
@@ -307,9 +311,9 @@ The following table shows the probability mass function per seat for the [poll a
 | 3 | 0% | 100% |  |
 | 4 | 0% | 100% |  |
 | 5 | 8% | 100% |  |
-| 6 | 40% | 92% |  |
-| 7 | 48% | 53% | Median |
-| 8 | 5% | 5% |  |
+| 6 | 41% | 92% |  |
+| 7 | 47% | 51% | Median |
+| 8 | 4% | 4% |  |
 | 9 | 0% | 0% |  |
 
 

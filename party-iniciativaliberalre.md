@@ -11,6 +11,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 7.0% | 4.0–9.5% | 3.6–10.0% | 3.3–10.4% | 2.8–11.3% |
+| [23 November–20 December 2026](2026-12-20-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 5.3% | 4.5–6.5% | 4.2–6.8% | 4.0–7.1% | 3.6–7.7% |
+| [15 November–13 December 2026](2026-12-13-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 4.7% | N/A | N/A | N/A | N/A |
 | [30 November–8 December 2026](2026-12-08-Intercampus.html) | Intercampus <br> CMTV, Correio da Manhã, Negócios and News Now | 7.5% | 6.2–9.1% | 5.9–9.5% | 5.6–9.9% | 5.0–10.8% |
 | [7–8 December 2026](2026-12-08-Aximage.html) | Aximage <br> Diário de Notícias | 7.8% | 6.5–9.6% | 6.1–10.1% | 5.8–10.5% | 5.2–11.4% |
 | [9 November–6 December 2026](2026-12-06-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 5.1% | 4.2–6.2% | 4.0–6.6% | 3.8–6.9% | 3.4–7.4% |
@@ -32,7 +34,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [7 September–3 October 2026](2026-10-03-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 6.7% | N/A | N/A | N/A | N/A |
 | [31 August–26 September 2026](2026-09-26-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 6.3% | N/A | N/A | N/A | N/A |
 | [24 August–18 September 2026](2026-09-18-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 6.5% | N/A | N/A | N/A | N/A |
-| [14–15 September 2026](2026-09-15-Aximage.html) | Aximage <br> Diário de Notícias | 6.2% | 5.2–8.0% | 4.8–8.5% | 4.6–8.9% | 4.1–9.7% |
+| [14–15 September 2026](2026-09-15-Aximage.html) | Aximage <br> Diário de Notícias | 6.4% | 5.2–8.0% | 4.8–8.5% | 4.6–8.9% | 4.1–9.7% |
 | [7–14 September 2026](2026-09-14-Intercampus.html) | Intercampus <br> Correio da Manhã | 9.9% | 8.4–11.7% | 8.0–12.2% | 7.7–12.7% | 7.0–13.6% |
 | [17 August–7 September 2026](2026-09-07-Pitagórica.html) | Pitagórica <br> CNN Portugal and TVI | 6.7% | N/A | N/A | N/A | N/A |
 | [1–7 September 2026](2026-09-07-Aximage.html) | Aximage <br> Folha Nacional | 7.9% | N/A | N/A | N/A | N/A |
@@ -135,10 +137,10 @@ The following table shows the probability mass function per percentage block of 
 | 0.5–1.5% | 0% | 100% |  |
 | 1.5–2.5% | 0.1% | 100% |  |
 | 2.5–3.5% | 5% | 99.9% |  |
-| 3.5–4.5% | 15% | 95% |  |
-| 4.5–5.5% | 14% | 81% |  |
-| 5.5–6.5% | 11% | 66% |  |
-| 6.5–7.5% | 14% | 55% | Median |
+| 3.5–4.5% | 13% | 95% |  |
+| 4.5–5.5% | 14% | 82% |  |
+| 5.5–6.5% | 12% | 69% |  |
+| 6.5–7.5% | 14% | 56% | Median |
 | 7.5–8.5% | 18% | 42% |  |
 | 8.5–9.5% | 15% | 24% |  |
 | 9.5–10.5% | 7% | 9% |  |
@@ -156,6 +158,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 1 | 0–2 | 0–2 | 0–2 | 0–2 |
+| [23 November–20 December 2026](2026-12-20-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 1 | 1 | 1 | 0–1 | 0–1 |
+| [15 November–13 December 2026](2026-12-13-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI |  |  |  |  |  |
 | [30 November–8 December 2026](2026-12-08-Intercampus.html) | Intercampus <br> CMTV, Correio da Manhã, Negócios and News Now | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | [7–8 December 2026](2026-12-08-Aximage.html) | Aximage <br> Diário de Notícias | 1 | 1–2 | 1–2 | 1–2 | 1–2 |
 | [9 November–6 December 2026](2026-12-06-Pitagórica.html) | Pitagórica <br> CNN Portugal, Sol and TVI | 1 | 1 | 0–1 | 0–1 | 0–1 |
@@ -278,8 +282,8 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 11% | 100% | Last Result |
-| 1 | 55% | 89% | Median |
+| 0 | 10% | 100% | Last Result |
+| 1 | 55% | 90% | Median |
 | 2 | 34% | 34% |  |
 | 3 | 0.1% | 0.1% |  |
 | 4 | 0% | 0% |  |
